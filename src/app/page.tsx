@@ -227,7 +227,7 @@ console.log("Hourly data received:", hourlyDisplayData);
 
         <p className="text-sm mt-8 text-[#005F73]">
           © {new Date().getFullYear()} Air Quality Monitor | Created by{" "}
-          <span className="font-semibold">SY IT [MITAOE]</span>
+          <span className="font-semibold">AB</span>
         </p>
       </div>
     </footer>
